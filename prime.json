@@ -1,8 +1,8 @@
 {
-  "primeRate": 7.0,
-  "effective": "2026-09-17",
-  "observed": "2026-12-03",
-  "checked": "2026-12-08",
+  "primeRate": 7.25,
+  "effective": "2026-12-10",
+  "observed": "2026-12-11",
+  "checked": "2026-12-15",
   "source": "Federal Reserve H.15 bank prime loan rate (FRED series DPRIME)",
   "sourceUrl": "https://fred.stlouisfed.org/series/DPRIME"
 }
